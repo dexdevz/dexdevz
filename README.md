@@ -4,8 +4,10 @@ I’m **VJ**, a full-stack developer building applied AI tools and on-chain prod
 
 ## Public code
 
+
 | Repository | What to look at |
 | :-- | :-- |
+| [FundTrace](https://github.com/dexdevz/fundtrace) | Multichain wallet analytics for Solana and EVM networks. Reconstructs funding flows from on-chain data, clusters wallets with shared funders, and stores scan history in PostgreSQL for replay. [Live demo](https://fundtrace-wallet-input.vercel.app/) |
 | [Haradrim](https://github.com/dexdevz/haradrim) | Solana wallet intelligence. Follow the React/TypeScript frontend through the Express API to live on-chain queries for counterparty graphs, funding flows, and wallet overlap. |
 | [SnitchScan](https://github.com/dexdevz/snitchscan) | Solana analytics backend and Telegram bot. Fastify, Helius RPC/DAS, PostgreSQL, and Redis support holder analysis, shared-funder tracing, and token risk signals. |
 | [Bagsboard](https://github.com/dexdevz/bagsboard-demo) | A Solana fee dashboard built around the Bags.fm API. Look up a token mint to see lifetime, claimed, and unclaimed fees together. |
@@ -24,6 +26,7 @@ Project walkthroughs and demos are in the **[VIJAI portfolio](https://vijai.fun/
 | **McDegens** | Wrote Rust/Anchor programs for a Solana game prototype, covering game state and reward logic. |
 
 ## Tools I build with
+
 
 - **Applied AI:** Python, LLM agents, approval workflows, API integrations
 - **Blockchain:** EVM and Solana, Solidity, Rust/Anchor, smart contracts, cross-chain routing
